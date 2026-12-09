@@ -1,20 +1,20 @@
 {
-  "name": "runstats",
-  "package": "runstats",
-  "version": "1.0.0",
-  "title": "مكتبة runstats — مكتبة runstats للغة APL للغة APL",
-  "description": "مكتبة runstats للغة APL. كلمات عربية للغة APL تلف حزمة runstats.",
-  "entry": "runstats_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "runstats"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "runstats"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-runstats"
+ "name": "runstats",
+ "package": "runstats",
+ "version": "1.0.0",
+ "title": "مكتبة runstats للغة APL",
+ "description": "مكتبة runstats للغة APL. كلمات عربية للغة APL تلف حزمة runstats.",
+ "entry": "runstats_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "runstats"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "runstats"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-runstats"
 }
