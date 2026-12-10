@@ -3,7 +3,7 @@
  "package": "runstats",
  "version": "1.0.0",
  "title": "مكتبة runstats للغة APL",
- "description": "مكتبة runstats للغة APL. كلمات عربية للغة APL تلف حزمة runstats.",
+ "description": "حساب الإحصاءات في مرور واحد بأسماء عربية: المتوسطات والانحدار.",
  "entry": "runstats_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
